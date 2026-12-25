@@ -4,7 +4,7 @@
 
 Stata can install packages from multiple sources. The most common source is the SSC code archive from Boston College. But you can also use `net install` to install from multiple locations, for example, directly from GitHub. The best practice is to make sure to uninstall any package using `ado uninstall packagename` before installing from a different source.
 
-However, Stata does not require you to formally uninstall before installing from a new source, and eventually Stata _might_ end up being confused as it is trying to track the same package from multiple sources. Especially if two or more sources has the same version number.
+However, Stata does not require you to formally uninstall before installing from a new source, and eventually Stata _might_ end up being confused as it is trying to track the same package from multiple sources. Especially if two or more sources have the same version number.
 
 When this happens and you are trying to uninstall or update a package, you can get an error similar to this one:
 
@@ -12,7 +12,7 @@ When this happens and you are trying to uninstall or update a package, you can g
 
 ## Solution 1 - Automatic solution
 
-All Stata packages has a version date. If that date is different between the multiple sources, then Stata can automatically clean this up by only keeping the most recent package. This clean up is done each time you run `adoupdate` and look for the "_package installed more than once; older copy removed_" message you can see in the image below.
+All Stata packages have a version date. If that date is different between the multiple sources, then Stata can automatically clean this up by only keeping the most recent package. This clean up is done each time you run `adoupdate` and look for the "_package installed more than once; older copy removed_" message you can see in the image below.
 
 If you have many user-written packages installed, then you might have to scroll up to right below `adoupdate` to see Stata gives you that output. You do not have to run `adoupdate` for a specific command as in the image below, just the command name with no other input is sufficient.
 
@@ -30,13 +30,13 @@ If you did something else than `ado uninstall packagename`, then try that now, a
 If you still get that error, then move to next solution.
 
 ## Solution 3 - Manual solution
-If the error persist after running `adoupdate`, then it is most likely due to two or more of the packages you have installed from different sources have the same version date. Stata does then not know which package to remove and which to keep. You will have to do it manually.
+If the error persists after running `adoupdate`, then it is most likely due to two or more of the packages you have installed from different sources having the same version date. Stata does then not know which package to remove and which to keep. You will have to do it manually.
 
 First, make sure that there are indeed multiple versions of the package installed. You can use `adoupdate` again for this, but this time you should specify the specific package name you get this error for, and use the option `verbose`, see the image below.
 
 ![multiple-package-source-adoupdate-verbose](https://user-images.githubusercontent.com/15911801/52811859-2957e600-3064-11e9-9a49-88669ecf34d4.png)
 
-In the picture you can see that the package `iefieldkit` was installed from three multiple sources, and at least two of these has the same version date.
+In the picture you can see that the package `iefieldkit` was installed from three different sources, and at least two of these have the same version date.
 
 Now you have to go to the file where Stata tracks the packages installed, called _stata.trk_. You find it in the _PLUS_ folder, and you find the path to the _PLUS_ folder on your computer by typing `sysdir`. See image below.
 
@@ -48,7 +48,7 @@ Copy the location for a package that you want to remove and search for that in t
 
 ![multiple-package-source-statatrk](https://user-images.githubusercontent.com/15911801/52812663-ff072800-3065-11e9-898c-ecb9c612569c.png)
 
-_WARNING:_ Do the next step very carefully, as you might have to reinstall Stata if you do something incorrectly. To be on the safe side, make a copy of the _stata.trk_ file first, so you can try to restore your current seetings if anything goes wrong.
+_WARNING:_ Do the next step very carefully, as you might have to reinstall Stata if you do something incorrectly. To be on the safe side, make a copy of the _stata.trk_ file first, so you can try to restore your current settings if anything goes wrong.
 
 For the packages you want to remove, delete all rows from the row starting with a upper case `S` to the row starting with lower case `e`. The `S` and the `e` rows should be included when you remove these rows. Repeat this for all the packages you want to remove.
 
