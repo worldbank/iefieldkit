@@ -13,18 +13,18 @@
 	- [ ] 3.6 **Create a .zip file** - Create a .zip file with all ado-files and help files in the folder you just created in the archive folder. Then remove all files but the .zip file from the archive folder.
 - [ ] 4. **Email Prof. Baum** - Email the .zip file created in step 3.4 to **kit.baum@bc.edu**.
 	- [ ] 4.1 - If any commands are added or deleted, make note of that in the email.
-	- [ ] 4.2 - If any of the meta info (title, description, keywords, version or authour/contact) has changed then include those updates in your email.
+	- [ ] 4.2 - If any of the meta info (title, description, keywords, version or author/contact) has changed then include those updates in your email.
 - [ ] 5. **Draft release note** - Go to the [release notes](https://github.com/worldbank/iefieldkit/releases) and draft a new release note for the new version. Follow the format from previous releases with links to [issues](https://github.com/worldbank/iefieldkit/issues) solved.
-- [ ] 6. **Wait for publication confirmation** - Do not proceed pass this step until Prof. Baum has confirmed that the new version is uploaded to the servers.
+- [ ] 6. **Wait for publication confirmation** - Do not proceed past this step until Prof. Baum has confirmed that the new version is uploaded to the servers.
 	- [ ] 6.1 - Update the package from SSC and make sure it's the latest version.
-- [ ] 7. **Merge version branch to *master*** - If step 2 and 3 was done correctly, then there should not be any merge conflicts in this step.
+- [ ] 7. **Merge version branch to *master*** - If steps 2 and 3 were done correctly, then there should not be any merge conflicts in this step.
 - [ ] 8. **Rebase *develop* to *master*** - This step brings edits done in 3 and 3.1, as well as version updates done in 3.2 and 3.3 into the *develop* branch. The same result can be accomplished - although by creating a slightly messier history - by merging *master* into *develop*. Regardless if the branches are merged or rebased, if any branches created of *develop* was not included in this version, make sure to rebase them to *develop* afterwards, otherwise there is a big risk for very messy conflicts in the future.
 - [ ] 9. **Publish release note** - Once the new version is up on SSC, publish the release note.
-- [ ] 10. **Close issues** - When the new version is up, close all the [issues](https://github.com/worldbank/iefieldkit/issues) that was solved in the new version.
+- [ ] 10. **Close issues** - When the new version is up, close all the [issues](https://github.com/worldbank/iefieldkit/issues) that were solved in the new version.
 - [ ] 11. **Send announce email** - If it is a major release (new commands or significant updates to existing commands), send an email to DIME Team to announce the new version.
-- [ ] 12. **Update the repo** - To keep the repo clean and organzied and to not create gnarly conflicts for the future, the following steps should be done:
+- [ ] 12. **Update the repo** - To keep the repo clean and organized and to not create gnarly conflicts for the future, the following steps should be done:
 	- [ ] 12.1 **Re-create develop branch** - All edits should now be done in the `develop` branches or branches from `develop`, so recreate it from master.
-	- [ ] 12.2 **Re-base outstanding branched** - There might be some edits in branches that were not included in this version. Re-base all those branched to `develop`. Abort any re-bases whith conflcits. Then in this issue list which brnaches were successfully re-based and which were aborted.
+	- [ ] 12.2 **Re-base outstanding branches** - There might be some edits in branches that were not included in this version. Re-base all those branches to `develop`. Abort any re-bases with conflicts. Then in this issue list which branches were successfully re-based and which were aborted.
 	
 	
 ### Version number and dates in ado-files and help files.

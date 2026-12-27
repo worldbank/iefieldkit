@@ -12,7 +12,7 @@ To install **iefieldkit**, type **`ssc install iefieldkit`** in Stata. This will
 
 To make sure that you have the most recent published version of **iefieldkit** installed type `adoupdate iefieldkit, update` in Stata, or type `adoupdate` and follow the instructions to update all your user-written Stata commands (including **iefieldkit**) on your computer.
 
-See [below](#more-on-installation) for more ways to installing the package and how to install unpublished versions of the package for development purposes.
+See [below](#more-on-installation) for more ways to install the package and how to install unpublished versions of the package for development purposes.
 
 ## Introduction
 
@@ -20,19 +20,19 @@ The `iefieldkit` is a package of commands for **primary data collection**. This 
 
 This package currently supports three major components of that workflow: **survey design**; **survey completion**; and **data cleaning and survey harmonization**.
 
-Read the [wiki articles](https://dimewiki.worldbank.org/wiki/Stata_Coding_Practices#iefieldkit) for these command for a thorough description on the use cases and work flows that these commands are intended for. See the helpfiles by typing `help` followed by the command name for instructions on how to run these commands in Stata.
+Read the [wiki articles](https://dimewiki.worldbank.org/wiki/Stata_Coding_Practices#iefieldkit) for these commands for a thorough description on the use cases and work flows that these commands are intended for. See the helpfiles by typing `help` followed by the command name for instructions on how to run these commands in Stata.
 
 Some features of the command might require meta data specific to SurveyCTO, but you are of course free to try these commands on any use case. **iefieldkit** is similar to the package [ietoolkit](https://github.com/worldbank/ietoolkit) but the commands in **iefieldkit** relates only to primary data collection using SurveyCTO.
 
 In this first version, `iefieldkit` performs the following three tasks:
 
-* _Before data collection_ , `ietestform` is a compliment to the ODK syntax test on SurveyCTO server as `ietestform` runs tests related to best practices on how to, and how not to use features in the ODK programming language to ensure data quality, especially if the data will be imported to Stata that has other restrictions than ODK syntax.
+* _Before data collection_ , `ietestform` is a complement to the ODK syntax test on SurveyCTO server as `ietestform` runs tests related to best practices on how to, and how not to use features in the ODK programming language to ensure data quality, especially if the data will be imported to Stata that has other restrictions than ODK syntax.
 * _During data collection_, `ieduplicates` and `iecompdup` (both previously released as a part of the package `ietoolkit` but now moved to this package) provide a workflow for detecting and resolving duplicate entries in the dataset, ensuring that the final survey dataset will be a correct record of the survey sample to merge onto the sampling database.
-* _After data collection_, the `iecodebook` commands provide a workflow for rapidly cleaning, harmonizing, and documenting datasets. `iecodebook` uses input specified in an Excel sheet, which provides a much more well-structured and easy to follow (especially for non-technical users) overview that the same operations written directly to a dofile.
+* _After data collection_, the `iecodebook` commands provide a workflow for rapidly cleaning, harmonizing, and documenting datasets. `iecodebook` uses input specified in an Excel sheet, which provides a much more well-structured and easy to follow (especially for non-technical users) overview than the same operations written directly to a dofile.
 
 ## More on installation
 
-The vast majority of users should install the command by typing `ssc install iefieldkit` in Stata. The only reason for not installing the package like that is if your are contributing to the development or testing not yet developed features and want to install unpublished versions of this package.
+The vast majority of users should install the command by typing `ssc install iefieldkit` in Stata. The only reason for not installing the package like that is if you are contributing to the development or testing not yet developed features and want to install unpublished versions of this package.
 
 ### Installing unpublished version of this package
 
